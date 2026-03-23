@@ -1,6 +1,10 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+#view:
+https://random-fdzzqtvd1-mits-projects-ad41f6d6.vercel.app/
+
 ## Getting Started
+
 
 First, run the development server:
 
